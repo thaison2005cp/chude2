@@ -1,0 +1,93 @@
+{
+  "rnn": [
+    {
+      "N": 512,
+      "vram_mb": 164.2,
+      "latency_ms": 14.64
+    },
+    {
+      "N": 1024,
+      "vram_mb": 270.6,
+      "latency_ms": 19.16
+    },
+    {
+      "N": 2048,
+      "vram_mb": 483.5,
+      "latency_ms": 37.85
+    },
+    {
+      "N": 4096,
+      "vram_mb": 918.9,
+      "latency_ms": 75.98
+    },
+    {
+      "N": 8192,
+      "vram_mb": 1798.8,
+      "latency_ms": 160.41
+    },
+    {
+      "N": 16384,
+      "vram_mb": 3558.5,
+      "latency_ms": 333.03
+    }
+  ],
+  "transformer": [
+    {
+      "N": 512,
+      "vram_mb": 299.8,
+      "latency_ms": 13.18
+    },
+    {
+      "N": 1024,
+      "vram_mb": 964.8,
+      "latency_ms": 41.83
+    },
+    {
+      "N": 2048,
+      "vram_mb": 3518.7,
+      "latency_ms": 159.29
+    },
+    {
+      "N": 4096,
+      "vram_mb": 13522.6,
+      "latency_ms": 615.64
+    },
+    {
+      "N": 8192,
+      "vram_mb": "OOM",
+      "latency_ms": "OOM"
+    }
+  ],
+  "linear_attn": [
+    {
+      "N": 512,
+      "vram_mb": 152.0,
+      "latency_ms": 19.52
+    },
+    {
+      "N": 1024,
+      "vram_mb": 262.4,
+      "latency_ms": 17.83
+    },
+    {
+      "N": 2048,
+      "vram_mb": 483.1,
+      "latency_ms": 17.39
+    },
+    {
+      "N": 4096,
+      "vram_mb": 924.5,
+      "latency_ms": 25.85
+    },
+    {
+      "N": 8192,
+      "vram_mb": 1807.4,
+      "latency_ms": 65.77
+    },
+    {
+      "N": 16384,
+      "vram_mb": 3573.1,
+      "latency_ms": 156.35
+    }
+  ]
+}
